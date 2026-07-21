@@ -43,4 +43,4 @@ export const seedTickets = [
   },
   {
     id: "WO-2011",
-    category:
+     category: "Furniture",
